@@ -9,7 +9,6 @@ Most of my work is private; here is code I can show.
 | Repo | What it shows |
 |---|---|
 | [agente-operaciones-mcp](https://github.com/xelar88/agente-operaciones-mcp) | Email triage agent on Claude: its own MCP server, BM25 retrieval, cost per email, an eval and an end-to-end test in CI |
-| [Lobosnocturnos-mod](https://github.com/xelar88/Lobosnocturnos-mod) | In-game app for a Minecraft community (Java, Fabric) and its Cloudflare Workers backend, published so members can audit it |
 
 ## Stack
 
